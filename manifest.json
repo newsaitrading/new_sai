@@ -1,0 +1,15 @@
+{
+  "name": "New Sai Trading",
+  "short_name": "New Sai",
+  "description": "Chicken wholesale billing & udhar system",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f1ec",
+  "theme_color": "#5c1010",
+  "icons": [
+    { "src": "ns-logo.png", "sizes": "any", "type": "image/png", "purpose": "any" },
+    { "src": "ns-logo.png", "sizes": "any", "type": "image/png", "purpose": "maskable" }
+  ]
+}
